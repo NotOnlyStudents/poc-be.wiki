@@ -13,6 +13,7 @@ Inserire come variabili d'ambiente "AWS_ACCESS_KEY_ID" e "AWS_SECRET_ACCESS_KEY"
 
 npm install -g serverless
 Creare file "serverless.yml" dentro la cartella del progetto next js con questo contenuto:
+
 myApp:
  component: "@sls-next/serverless-component@1.18.0"
 

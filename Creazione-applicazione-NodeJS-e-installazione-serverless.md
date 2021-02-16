@@ -18,4 +18,4 @@ Creare file "serverless.yml" dentro la cartella del progetto next js con questo 
 
  component: "@sls-next/serverless-component@1.18.0""
 
-Fatto questo è sufficiente usare il comando "serverless" per effettuare il deploy su cloudfront e in automatico crea un bucket.
+Fatto questo è sufficiente digitare il comando "serverless" nel CLI per effettuare il deploy su cloudfront e in automatico crea un bucket.
